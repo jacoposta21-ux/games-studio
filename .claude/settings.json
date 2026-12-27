@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "thrixel": {
+      "source": {
+        "source": "github",
+        "repo": "thrixel/build-world"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "thrixel@thrixel": true
+  }
+}
