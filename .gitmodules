@@ -1,0 +1,30 @@
+[submodule "shared/threejs-game-skills"]
+	path = shared/threejs-game-skills
+	url = https://github.com/jacoposta21-ux/threejs-game-skills.git
+	branch = main
+	shallow = true
+[submodule "shared/JoltPhysics"]
+	path = shared/JoltPhysics
+	url = https://github.com/jacoposta21-ux/JoltPhysics.git
+	branch = master
+	shallow = true
+[submodule "shared/Terrain3D"]
+	path = shared/Terrain3D
+	url = https://github.com/jacoposta21-ux/Terrain3D.git
+	branch = main
+	shallow = true
+[submodule "shared/voxeltools"]
+	path = shared/voxeltools
+	url = https://github.com/jacoposta21-ux/voxeltools.git
+	branch = master
+	shallow = true
+[submodule "shared/recastnavigation"]
+	path = shared/recastnavigation
+	url = https://github.com/jacoposta21-ux/recastnavigation.git
+	branch = main
+	shallow = true
+[submodule "shared/Effekseer"]
+	path = shared/Effekseer
+	url = https://github.com/jacoposta21-ux/Effekseer.git
+	branch = master
+	shallow = true
